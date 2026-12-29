@@ -2,7 +2,7 @@
 
 **Signal raster** · Fold a stereo signal along a drawn scan curve.
 
-![Atlas 053 Signal raster CLAP editor with Fold, Scan, Palette and Contrast controls](docs/screenshot.png)
+![Atlas 053 Signal raster Arcade Phosphor CLAP editor with Fold, Scan, Palette and Contrast controls](docs/screenshot.png)
 
 [More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-053-glsleditor-audioplugin-linux-x86_64.clap.tar.gz` — extract `atlas-053-glsleditor-audioplugin.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-053-glsleditor-audioplugin-macos-arm64.clap.tar.gz` — extract `atlas-053-glsleditor-audioplugin.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Arcade Phosphor** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=53 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_053_glsleditor_audioplugin.so` to `atlas-053-glsleditor-audioplugin.clap`.
-On macOS, package `target/release/libatlas_053_glsleditor_audioplugin.dylib` into `atlas-053-glsleditor-audioplugin.clap/Contents/MacOS/atlas-053-glsleditor-audioplugin`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 
