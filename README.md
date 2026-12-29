@@ -1,10 +1,16 @@
 # atlas-053-glsleditor-audioplugin
 
-Live-coding GLSL fragment shader editor inside a DAW slot
+**Signal raster** · Fold a stereo signal along a drawn scan curve.
+
+![Atlas 053 Signal raster CLAP editor with Fold, Scan, Palette and Contrast controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [COx2/glslEditor_AudioPlugin](https://github.com/COx2/glslEditor_AudioPlugin) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Live-coding GLSL fragment shader editor inside a DAW slot
 
 ## Download (Linux & macOS CLAP)
 
